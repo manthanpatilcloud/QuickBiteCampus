@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="fcbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#29221E"/>
+      <stop offset="100%" stop-color="#443227"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D99457"/>
+      <stop offset="100%" stop-color="#B06B35"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#fcbg)"/>
+  <!-- Warm illuminated food court signage -->
+  <rect x="60" y="65" width="300" height="72" rx="14" fill="#1F1A17" stroke="#F97316" stroke-width="3"/>
+  <text x="90" y="110" font-family="sans-serif" font-weight="700" font-size="26" fill="#FFFBF5">FOOD COURT</text>
+  <rect x="410" y="65" width="330" height="72" rx="14" fill="#1F1A17" stroke="#F59E0B" stroke-width="3"/>
+  <text x="445" y="110" font-family="sans-serif" font-weight="700" font-size="24" fill="#FBBF24">WOK · PIZZA · SHAKES</text>
+  <!-- Wooden counter -->
+  <rect x="0" y="340" width="800" height="260" fill="url(#wood)"/>
+  <!-- Mango Shakes -->
+  <g transform="translate(80,255)">
+    <polygon points="15,20 85,20 74,165 26,165" fill="#F59E0B" stroke="#FFFBF5" stroke-width="4"/>
+    <ellipse cx="50" cy="24" rx="34" ry="11" fill="#FFFBF5"/>
+    <line x1="65" y1="-25" x2="52" y2="45" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(175,270)">
+    <polygon points="15,20 80,20 70,155 25,155" fill="#FBBF24" stroke="#FFFBF5" stroke-width="4"/>
+    <ellipse cx="47" cy="24" rx="31" ry="10" fill="#FFFBF5"/>
+    <line x1="35" y1="-20" x2="46" y2="45" stroke="#EA580C" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- Wood-fired Paneer Tikka Pizza -->
+  <circle cx="435" cy="450" r="122" fill="#8C4A27"/>
+  <circle cx="435" cy="450" r="108" fill="#E8A94E"/>
+  <circle cx="435" cy="450" r="94" fill="#FDE08D"/>
+  <circle cx="435" cy="450" r="88" fill="none" stroke="#DC2626" stroke-width="8" stroke-dasharray="14 10"/>
+  <!-- Paneer cubes & peppers -->
+  <rect x="392" y="405" width="22" height="22" rx="4" fill="#FFF7ED" stroke="#EA580C" stroke-width="3"/>
+  <rect x="452" y="402" width="22" height="22" rx="4" fill="#FFF7ED" stroke="#EA580C" stroke-width="3"/>
+  <rect x="424" y="445" width="22" height="22" rx="4" fill="#FFF7ED" stroke="#EA580C" stroke-width="3"/>
+  <rect x="386" y="468" width="22" height="22" rx="4" fill="#FFF7ED" stroke="#EA580C" stroke-width="3"/>
+  <rect x="466" y="465" width="22" height="22" rx="4" fill="#FFF7ED" stroke="#EA580C" stroke-width="3"/>
+  <circle cx="435" cy="410" r="7" fill="#16A34A"/>
+  <circle cx="478" cy="442" r="7" fill="#16A34A"/>
+  <circle cx="395" cy="445" r="7" fill="#16A34A"/>
+  <!-- Wok Hakka Noodles Bowl -->
+  <path d="M595 435 Q680 545 765 435 Z" fill="#1C1917"/>
+  <ellipse cx="680" cy="435" rx="85" ry="26" fill="#F59E0B"/>
+  <path d="M620 432 Q650 398 680 430 Q710 395 740 432" fill="none" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M635 442 Q680 412 725 442" fill="none" stroke="#EA580C" stroke-width="5" stroke-linecap="round"/>
+</svg>

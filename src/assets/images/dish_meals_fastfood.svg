@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FAF0E4"/>
+  <!-- Gourmet Veg Burger Plate (Top Left) -->
+  <circle cx="220" cy="175" r="128" fill="#8C5327"/>
+  <circle cx="220" cy="175" r="114" fill="#A16233"/>
+  <circle cx="215" cy="175" r="78" fill="#16A34A"/>
+  <circle cx="215" cy="175" r="68" fill="#FACC15"/>
+  <circle cx="215" cy="168" r="62" fill="#D97706"/>
+  <circle cx="195" cy="152" r="4" fill="#FEF3C7"/>
+  <circle cx="225" cy="146" r="4" fill="#FEF3C7"/>
+  <circle cx="242" cy="166" r="4" fill="#FEF3C7"/>
+  <!-- Golden Masala Dosa Brass Platter (Top Right) -->
+  <circle cx="575" cy="215" r="148" fill="#CA8A04"/>
+  <circle cx="575" cy="215" r="134" fill="#15803D"/>
+  <path d="M470 250 Q555 85 680 235 Q560 325 470 250 Z" fill="#EA580C" stroke="#9A3412" stroke-width="5"/>
+  <circle cx="625" cy="128" r="34" fill="#DC2626" stroke="#FEF08A" stroke-width="4"/>
+  <circle cx="678" cy="192" r="24" fill="#FFFBF5" stroke="#FEF08A" stroke-width="3"/>
+  <!-- Grilled Paneer Wraps (Bottom Left) -->
+  <rect x="85" y="340" width="235" height="215" rx="22" fill="#9A5B2C"/>
+  <g transform="rotate(-16 180 445)">
+    <rect x="115" y="390" width="155" height="58" rx="24" fill="#FDE68A" stroke="#D97706" stroke-width="4"/>
+    <line x1="145" y1="395" x2="145" y2="443" stroke="#92400E" stroke-width="4"/>
+    <line x1="185" y1="395" x2="185" y2="443" stroke="#92400E" stroke-width="4"/>
+    <line x1="225" y1="395" x2="225" y2="443" stroke="#92400E" stroke-width="4"/>
+  </g>
+  <g transform="rotate(10 215 495)">
+    <rect x="125" y="468" width="155" height="58" rx="24" fill="#FDE68A" stroke="#D97706" stroke-width="4"/>
+    <line x1="155" y1="473" x2="155" y2="521" stroke="#92400E" stroke-width="4"/>
+    <line x1="195" y1="473" x2="195" y2="521" stroke="#92400E" stroke-width="4"/>
+  </g>
+  <!-- Rajma Chawal Bowl (Bottom Right) -->
+  <circle cx="560" cy="465" r="108" fill="#FFFBF5" stroke="#D6C6B4" stroke-width="6"/>
+  <circle cx="560" cy="465" r="92" fill="#F5F5F4"/>
+  <circle cx="560" cy="465" r="64" fill="#9A3412"/>
+  <circle cx="545" cy="450" r="10" fill="#7C2D12"/>
+  <circle cx="580" cy="462" r="10" fill="#7C2D12"/>
+  <circle cx="556" cy="485" r="10" fill="#7C2D12"/>
+  <circle cx="565" cy="458" r="12" fill="#16A34A"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#302119"/>
+      <stop offset="100%" stop-color="#4A3224"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#302119" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#hbg)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <!-- Chalkboard -->
+  <rect x="55" y="60" width="275" height="215" rx="12" fill="#1C1917" stroke="#D97706" stroke-width="6"/>
+  <text x="82" y="106" font-family="sans-serif" font-weight="700" font-size="22" fill="#FBBF24">HOSTEL CANTEEN</text>
+  <text x="82" y="148" font-family="monospace" font-size="17" fill="#FFFBF5">Masala Maggi    ₹35</text>
+  <text x="82" y="182" font-family="monospace" font-size="17" fill="#FFFBF5">Aloo Paratha    ₹45</text>
+  <text x="82" y="216" font-family="monospace" font-size="17" fill="#FFFBF5">Bread Omelette  ₹50</text>
+  <text x="82" y="250" font-family="sans-serif" font-size="14" fill="#FB923C">Open Till 1:00 AM</text>
+  <!-- Amber hanging bulbs -->
+  <line x1="470" y1="0" x2="470" y2="120" stroke="#A8A29E" stroke-width="3"/>
+  <circle cx="470" cy="140" r="24" fill="#FBBF24"/>
+  <line x1="650" y1="0" x2="650" y2="120" stroke="#A8A29E" stroke-width="3"/>
+  <circle cx="650" cy="140" r="24" fill="#FBBF24"/>
+  <!-- Wooden Hostel Counter -->
+  <rect x="0" y="345" width="800" height="255" fill="#C68B59"/>
+  <rect x="0" y="345" width="800" height="20" fill="#9A6438"/>
+  <!-- Butter Aloo Paratha -->
+  <ellipse cx="215" cy="468" rx="122" ry="62" fill="#F3E8DC"/>
+  <ellipse cx="215" cy="465" rx="104" ry="50" fill="#D97706"/>
+  <ellipse cx="215" cy="462" rx="92" ry="42" fill="#F59E0B"/>
+  <rect x="195" y="446" width="40" height="28" rx="6" fill="#FEF08A"/>
+  <!-- Steaming Masala Maggi Bowl -->
+  <path d="M380 435 Q470 555 560 435 Z" fill="#9A3412"/>
+  <ellipse cx="470" cy="435" rx="90" ry="30" fill="#FBBF24"/>
+  <path d="M405 432 Q435 398 470 430 Q505 398 535 432" fill="none" stroke="#FEF08A" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="445" cy="428" r="6" fill="#16A34A"/>
+  <circle cx="496" cy="434" r="6" fill="#16A34A"/>
+  <circle cx="472" cy="422" r="5" fill="#DC2626"/>
+  <!-- Bread Omelette -->
+  <ellipse cx="670" cy="472" rx="96" ry="48" fill="#FFFBF5"/>
+  <rect x="615" y="438" width="108" height="66" rx="12" fill="#FACC15" stroke="#B45309" stroke-width="4"/>
+  <circle cx="650" cy="465" r="5" fill="#16A34A"/>
+  <circle cx="685" cy="474" r="5" fill="#DC2626"/>
+</svg>

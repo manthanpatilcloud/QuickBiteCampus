@@ -1,0 +1,8 @@
+{
+  "name": "QuickBite",
+  "description": "Campus food-ordering and queue-skipping web app with student discovery, price comparison, loyalty rewards, isolated canteen staff dashboards, and college admin oversight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
